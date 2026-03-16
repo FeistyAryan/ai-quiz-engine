@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+alembic
+sqlalchemy>=2.0.0
+asyncpg
+greenlet
+python-dotenv
+pydantic-settings
+PyMuPDF
+openai
+google-genai
+python-multipart
+celery
+redis
